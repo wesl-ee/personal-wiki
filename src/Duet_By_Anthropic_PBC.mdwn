@@ -1,0 +1,62 @@
+There's a lot of change going on in the world of software engineering. I already
+had a lot of problems with the word "engineering" attached to a job where all
+you do is type on a keyboard all day; now I can celebrate its permadeath.
+
+When I was a young man, that is, when I was still programming: I was hardcore.
+
+In my first year of college I used  `vim` only. Nothing on autocomplete. I knew
+how to program. Syntax completion was a handicap, a folding-walker for the mind.
+You, those of you using autocomplete, were elderly, pathetic, and ready to be
+put out to pasture. I was not, simply. I thought less of your capacity as a
+programmer if you used any autocomplete, Intellisense, any IDE bullshit that
+would type for you. Letters, syntax, function calls and arguments came from me,
+from my divine hand. Because *I* knew how to program.
+
+<figure>
+[[!template id="hooya-img.tmpl" cid="bafkreidh4vhcczgtwibmxmg4ayiczfsjwcwjtye7gj3iuqbw6v3ojewadm" size=medium]]
+<figcaption>2016. Authoring a vim syntax file for LC3 assembly</figcaption>
+</figure>
+
+It's true. I won't deny it: I said a lot of mean things about people using
+autocomplete, mean things about people using IDEs, mean things about people
+smashing tab and shift+tab to madly thumb up and down through their
+Intellisense, with the consequence of mid-20s-onset carpal tunnel, just to read
+unintelligible function names: the libraries have docs, the languages have docs,
+just fucking read them. Or pull up the header files. Jesus.
+
+I switched to neovim eventually, for speed of recall. I already knew the
+names of functions I needed (or I could look them up in the docs, like holy shit
+brother) and a `Ctrl+N` down once to select the function after I had typed a
+fraction of its name was so much more efficient. It also filled in the argument
+names for me once I selected it like this and put the whole call right in front
+of where I was typing, right in the terminal.
+
+I programmed in Rust, Go and friends like this for several years in a
+professional and personal capacity, and had a lot of fun doing it, still
+maintaining my mode-based `nvim` elitism. I carried my config file all the way
+from freshman to senior year of college and beyond, taking some remotely-copied,
+barely-modified version of it always with me, close to my chest as a point of
+pride, forward and into wherever my career in software led me, only making
+tweaks based on need or desire. But never with any idea it would ever be
+different.
+
+Briefly, today I was reminded of my innocence. I saw some old screenshots. I
+remembered I used to sit down at my desk: throw myself fully, for a few
+days, before the devotional act of ricing my computer. When I was 17, this was
+my altar: my desktop. This is how people knew me and, importantly, how I
+understood myself:
+
+<figure>
+[[!template id="hooya-img.tmpl" cid="bafkreihdmqulnpm36fycdj77faticmyzg6vpbyet5sn3txpjmss5npl2xu" size=medium]]
+</figure>
+
+I used to program. I used to type on the computer. I was so innocent. And I
+never, never never thought it would ever be like this.
+
+<figure>
+<video controls preload=auto>
+<source src="https://web.hooya.wesl.ee/cid-content/bafkreie7vyls7k5t2wu4hgxt5nhlxg5bssmhkw2evq2w3ffuhcecbl6qwu" type="video/webm">
+</video>
+</figure>
+
+> Hey Wes.
