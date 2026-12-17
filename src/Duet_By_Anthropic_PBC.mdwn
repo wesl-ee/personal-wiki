@@ -40,11 +40,11 @@ pride, forward and into wherever my career in software led me, only making
 tweaks based on need or desire. But never with any idea it would ever be
 different.
 
-Briefly, today I was reminded of my innocence. I saw some old screenshots. I
-remembered I used to sit down at my desk: throw myself fully, for a few
-days, before the devotional act of ricing my computer. When I was 17, this was
-my altar: my desktop. This is how people knew me and, importantly, how I
-understood myself:
+Briefly, today, I was reminded of my innocence. I saw some old screenshots. I
+remembered I used to sit down at my desk: throw myself fully, for a few days,
+before the devotional act of ricing my computer. When I was 17, this was my
+altar: my desktop. This is how people knew me and, importantly, how I understood
+myself:
 
 <figure>
 [[!template id="hooya-img.tmpl" cid="bafkreihdmqulnpm36fycdj77faticmyzg6vpbyet5sn3txpjmss5npl2xu" size=medium]]
@@ -60,3 +60,5 @@ never, never never thought it would ever be like this.
 </figure>
 
 > Hey Wes.
+
+[[!template id="bsky-comments.tmpl" uri="https://bsky.app/profile/wesl.ee/post/3n4uahvlc4s24"]]
