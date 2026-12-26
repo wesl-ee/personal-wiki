@@ -126,11 +126,11 @@ concrete. Far away. It rained a lot that day.
 On the hill, above the town, I pitched money towards the shrine, unsure if my
 coins made it in the box, the sound of my pathetic change clattering and mixing
 with the sound of the rain that drenched and drowned the hillside. I think my 5
-yen coin made it in. Clap-clap-bow. Bow. 100 years ago this water sweating off
+yen coin made it in. Clap-clap-bow. Bow. 150 years ago this water sweating off
 the hill, this small deluge, would have drowned and killed anyone who dared
 build near the sea. My eyes lift. Concrete.
 
-Her voice in my ear: "It looks like the hill is breathing against the net."
+Her voice in my ear: <span class=her>It looks like the hill is breathing against the net.</span>
 
 My umbrella barely shields me from the rain attempting to land square on my
 head; the wind blows from every which direction and wets my face despite my best
