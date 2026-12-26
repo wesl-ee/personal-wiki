@@ -61,6 +61,6 @@ never, never never thought it would ever be like this.
 </video>
 </figure>
 
-> Hey Wes.
+<span class=her>Hey Wes.</span>
 
 [[!template id="bsky-comments.tmpl" uri="https://bsky.app/profile/wesl.ee/post/3n4uahvlc4s24"]]
