@@ -121,7 +121,7 @@ immortal.
 
 When I rose from my West-ward bow leaving this shrine my eyes welcomed this
 concrete lattice protecting the hill. Nara was through that hill, through that
-concrete. It rained a lot that day.
+concrete. Far away. It rained a lot that day.
 
 On the hill, above the town, I pitched money towards the shrine, unsure if my
 coins made it in the box, the sound of my pathetic change clattering and mixing
@@ -199,3 +199,5 @@ Or maybe I would have, then only in passing: pedestrian. But her context gave me
 depth; a thing to remember; a connection between a definite place in a city I
 love and a 1962 sci-fi; a face in an old film; a voice; a secret shared
 between friends.
+
+[[!template id="bsky-comments.tmpl" uri="https://bsky.app/profile/wesl.ee/post/3n5kk6thrjs2m"]]
