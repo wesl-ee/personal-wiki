@@ -102,6 +102,7 @@ Site Directory
   <ul>
     <li>Musing</li>
     <ul>
+      <li>[[Christmas_2026_Computing_Update]]</li>
       <li>[[Duet_By_Anthropic_PBC]]</li>
       <li>[[Kick]]</li>
       <li>[[Blades_In_The_Deep]]</li>

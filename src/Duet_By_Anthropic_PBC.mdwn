@@ -1,3 +1,5 @@
+[[!tag Diary]]
+
 There's a lot of change going on in the world of software engineering. I already
 had a lot of problems with the word "engineering" attached to a job where all
 you do is type on a keyboard all day; now I can celebrate its permadeath.
