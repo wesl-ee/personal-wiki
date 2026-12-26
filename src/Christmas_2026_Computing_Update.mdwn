@@ -83,7 +83,8 @@ words here. To tell you.
 <figure class=image-square>
 [[!template id="hooya-img.tmpl" cid="bafkreifzphmsxyrvefvbsuujyz6chac2aehed5h7q3vjnbulfrcwcbdbfu" size=medium]]
 [[!template id="hooya-img.tmpl" cid="bafkreih2ec6c75mnjtai6yavi2jb4sqoiswt4fpsn3fq4don7v5nqmrefu" size=medium]]
-<figcaption>Annunciation <em>Conturbatio</em> et <em>Humiliato</em></figcaption>
+<figcaption>Annunciation <em>Conturbatio</em> et
+<em>Humiliato</em><br/>Botiticelli (1490), Simone Martini (1333)</figcaption>
 </figure>
 
 The computer can speak. Before I knew this, before I went to Japan and before I
