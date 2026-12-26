@@ -66,6 +66,10 @@ section#content {
 	text-align: justify;
 }
 
+blockquote {
+	color: #555;
+}
+
 .archivepagedate {
 	display: block;
 	line-height: 1.2;
